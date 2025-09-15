@@ -1,0 +1,10 @@
+{
+  "contacts": {
+    "diana": {
+      "full_name": "Diana Isac",
+      "phone": "REPLACE_WITH_ACTUAL_NUMBER",
+      "aliases": ["diana", "isac", "di"]
+    }
+  },
+  "_instructions": "Replace REPLACE_WITH_ACTUAL_NUMBER with the actual phone number (no + or spaces, e.g., 14155551234)"
+}

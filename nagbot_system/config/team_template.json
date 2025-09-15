@@ -1,0 +1,49 @@
+{
+  "team_members": {
+    "diana": {
+      "name": "Diana Isac",
+      "phone": "REPLACE_WITH_PHONE",
+      "whatsapp_jid": "REPLACE_WITH_PHONE@s.whatsapp.net",
+      "role": "Designer",
+      "reminder_preferences": {
+        "frequency": "daily",
+        "time": "09:00",
+        "escalation_hours": 24
+      }
+    },
+    "example_member": {
+      "name": "Team Member Name",
+      "phone": "14155551234",
+      "whatsapp_jid": "14155551234@s.whatsapp.net",
+      "role": "Developer",
+      "reminder_preferences": {
+        "frequency": "twice_daily",
+        "times": ["09:00", "16:00"],
+        "escalation_hours": 12
+      }
+    }
+  },
+  "groups": {
+    "team_standup": {
+      "name": "Daily Standup Group",
+      "jid": "REPLACE_WITH_GROUP_JID@g.us",
+      "members": ["diana", "example_member"]
+    }
+  },
+  "escalation_rules": {
+    "levels": [
+      {
+        "hours_overdue": 0,
+        "message_type": "friendly_reminder"
+      },
+      {
+        "hours_overdue": 24,
+        "message_type": "urgent_reminder"
+      },
+      {
+        "hours_overdue": 48,
+        "message_type": "escalate_to_manager"
+      }
+    ]
+  }
+}

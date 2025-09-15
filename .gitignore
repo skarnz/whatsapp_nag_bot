@@ -1,0 +1,39 @@
+# External repositories (cloned separately)
+whatsapp-mcp/
+nagbot_system/Trello-MCP-Server/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Config files with sensitive data
+config/contacts.json
+config/team.json
+config/credentials.json
+
+# Keep templates
+!config/*_template.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
